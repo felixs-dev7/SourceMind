@@ -1,0 +1,74 @@
+# ==========================================
+# 1. ABHÄNGIGKEITEN & MODULE (Node.js)
+# ==========================================
+node_modules/
+/.pnp
+.pnp.js
+
+# Erzeugte Build-Dateien (Next.js / Vite / Nuxt)
+.next/
+out/
+dist/
+build/
+.docusaurus/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# 2. KI & DATENBANK SPEZIFISCH (Wichtig für SourceMind!)
+# ==========================================
+
+# Umgebungsvariablen & API-Keys (NIEMALS HOCHLADEN!)
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.*.local
+*.env
+
+# Lokale Dokumente, die du zum Testen hochlädst
+# (Verhindert, dass deine privaten PDFs oder DOCX-Dateien auf GitHub landen)
+/uploads/
+/data/
+/source_documents/
+*.pdf
+*.docx
+
+# Lokale Vektordatenbank-Daten (z. B. falls ChromaDB oder SQLite lokal laufen)
+/chroma_data/
+/vector_store/
+*.db
+*.sqlite
+
+# Lokale KI-Modelle (falls du LLMs offline nutzt)
+/.models/
+*.gguf
+
+# ==========================================
+# 3. CODE-ASSISTENTEN & EDITOREN (Claude / VS Code)
+# ==========================================
+
+# VS Code Einstellungen (falls du sie nicht teilen willst)
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Claude Code / AI-Assistenten Verlauf & Caches
+.claude/
+.anthropic/
+
+# ==========================================
+# 4. SYSTEMDATEIEN
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
